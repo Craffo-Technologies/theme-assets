@@ -1141,3 +1141,42 @@ section.prestige-banner_rectangle h2{
   	padding-bottom: 0rem !important;
   }
 }
+
+
+.prestige-header .sicon-lang::before {
+  content: "\f0c3" !important;
+}
+
+.prestige-header salla-localization-modal {
+  position: absolute !important;
+}
+
+.prestige-header .s-user-menu-trigger {
+  padding: 0 !important;
+}
+.prestige-header salla-cart-summary,
+.prestige-header salla-user-menu {
+  display: flex;
+  align-items: center;
+}
+.prestige-header > div:last-child {
+  gap: 10px;
+  margin-inline-start: 16px;
+}
+.prestige-header salla-cart-summary .sicon-shopping-bag {
+  margin: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+}
+
+.prestige-header .s-cart-summary-count {
+  top: -10px !important;
+  left: -10px !important;
+  right: auto !important;
+}
+
+
+.store-header div.gap-4:has(> a.mburger):has(> salla-localization-modal) > div[onclick*="localization::open"] {
+  margin-left: -8px;
+}
