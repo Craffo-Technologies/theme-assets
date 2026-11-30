@@ -1,0 +1,5 @@
+.product-single salla-cashback-banner,
+.product-single salla-loyalty-points-banner,
+.product-single .breadcrumbs {
+	display: none !important;
+}
