@@ -8,7 +8,7 @@ display: none !important;
 }
 #main-content > section.py-20.sense-categories.block.block > div > div:nth-child(2)  {
 display: grid !important;
-grid-template-columns: repeat(5, minmax(0, 1fr)) !important;	
+grid-template-columns: repeat(6, minmax(0, 1fr)) !important;	
 }
 @media (max-width: 768px){
 .s-products-slider-card{
@@ -17,16 +17,16 @@ max-width: 11rem !important;
 }
 #main-content > section.py-20.sense-categories.block.block > div > div:nth-child(2)  {
 display: grid !important;
-grid-template-columns: repeat(5, minmax(0, 1fr)) !important;	
-gap: 0.4rem !important;
+grid-template-columns: repeat(6, minmax(0, 1fr)) !important;	
+gap: 1rem !important;
 font-size: 0.7rem !important;
 }
 .py-20.sense-categories.block.block > div > div.grid.grid-cols-3  > a  > span{
 font-size: 0.7rem !important;	
 }
 #main-content > section.py-20.sense-categories.block.block > div > div.grid  a > div{
-width: 3.8rem !important;
-height: 3.8rem !important;
+width: 3.2rem !important;
+height: 3.2rem !important;
 }
 #main-content > section.py-20.sense-categories.block.block > div > div.text-center.mb-12 > p{
 font-size: 1.5rem !important;
@@ -68,7 +68,6 @@ font-size: 0.8rem !important;
 font-size: 0.6rem !important;
 text-align: center !important;
 justify-content: center !important;
-margin: auto !important;
 line-height: 0.9rem !important;
 }
 }
