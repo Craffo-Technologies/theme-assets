@@ -290,3 +290,10 @@ form salla-search div div div.s-search-input-wrapper span span {
         display: none !important;
     }
 }
+
+
+
+
+.s-payments-list-item:has(img[alt="COD"]) {
+  display: none !important;
+}
