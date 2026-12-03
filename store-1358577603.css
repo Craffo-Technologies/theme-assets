@@ -1180,3 +1180,10 @@ section.prestige-banner_rectangle h2{
 .store-header div.gap-4:has(> a.mburger):has(> salla-localization-modal) > div[onclick*="localization::open"] {
   margin-left: -8px;
 }
+.prestige-about-us img{
+	    border-top-right-radius: 1.5rem !important;
+}
+
+.prestige-about-us div.relative > div{
+    bottom: -1.5rem !important;
+}
