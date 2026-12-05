@@ -12,3 +12,20 @@ background-color: #858585 !important; }
 .s-product-card-content > div.s-product-card-content-footer > salla-add-product-button > div > salla-button > button , .s-product-card-content > div.s-product-card-content-footer > salla-add-product-button > div > salla-button , .s-block--brand .s-block--header-brand .slide-brand .brand-item , .s-payments-list .s-payments-list-item , .s-block.s-block--brand.relative.overflow-hidden.from-inherit.s-block--header-brand.in-header > div.slide-brand.flex > ul > li > a{
   background: var(--color-background) !important;
 }
+
+.yasmeen-main-content.main-content form  salla-product-options,
+.s-comments-product{
+	background-color: transparent !important;
+}
+
+.s-product-options-grid-mode input:checked+div{
+	border-color: var(--color-primary) !important;
+		background-color: transparent !important;
+}
+
+
+.s-product-options-grid-mode-span{
+	    background-color: var(--color-primary) !important;
+     color: var(--main-text-color) !important;
+     	border-color: var(--color-primary) !important;
+}
