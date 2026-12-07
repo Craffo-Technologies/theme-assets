@@ -291,7 +291,9 @@ form salla-search div div div.s-search-input-wrapper span span {
     }
 }
 
-
+#app > div.app-inner.flex.flex-col.min-h-full > footer > div > div.items-center.w-full > div:nth-child(3){
+	display: none !important;
+}
 
 
 .s-payments-list-item:has(img[alt="COD"]) {
