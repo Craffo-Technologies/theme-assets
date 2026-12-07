@@ -29,3 +29,35 @@ background-color: #858585 !important; }
      color: var(--main-text-color) !important;
      	border-color: var(--color-primary) !important;
 }
+
+
+
+
+.s-product-card-entry .s-product-card-image,
+.product-single .details-slider .swiper-slide,
+.swiper-autoheight .swiper-wrapper{
+	background-color: transparent !important;
+}
+
+.details-slider .swiper,
+.details-slider .s-slider-container,
+.details-slider .swiper-slide,
+.details-slider .magnify-wrapper,
+.details-slider .s-slider-thumbs,
+.details-slider .s-slider-thumbs .swiper-slide,
+.details-slider img{
+  background-color: transparent !important;
+  --tw-ring-shadow: none !important;
+  --tw-ring-offset-shadow:  none !important;
+}
+.details-slider .swiper { border: none !important; }
+
+.product-single .s-button-outline,
+.s-slider-thumbs .s-slider-thumbs-container .swiper-slide:after,
+.s-slider-thumbs .swiper-slide > img{
+	border: none !important;
+	    --tw-ring-offset-shadow: none !important;
+	        --tw-ring-shadow: none !important;
+}
+
+
