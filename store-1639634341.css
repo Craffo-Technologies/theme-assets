@@ -8,3 +8,46 @@
 .s-product-options-colors-wrapper input[type=radio]+label div{
 	    color: var(--color-text-store) !important;
 }
+
+
+.cart-item.bg-white,
+salla-cart-summary-card,
+.s-cart-summary-card {
+  background-color: var(--color-background-store, #222222) !important;
+}
+
+.cart-item.bg-white *:not(button):not(.s-button-element):not(.s-button-element *),
+salla-cart-summary-card *:not(button):not(.s-button-element):not(.s-button-element *),
+.s-cart-summary-card *:not(button):not(.s-button-element):not(.s-button-element *) {
+  color: var(--color-text-store, #e0cfb7) !important;
+}
+
+.cart-item.bg-white input,
+.s-cart-summary-card input {
+  background-color: transparent !important;
+  color: var(--color-text-store, #e0cfb7) !important;
+  border-color: var(--color-primary-dark, #baa991) !important;
+}
+.s-cart-summary-card-bar,
+.s-cart-summary-card-bar * {
+  background-color: var(--color-background-store, #222222) !important;
+  color: var(--color-text-store, #e0cfb7) !important;
+}
+
+
+salla-cart-summary-card,
+.s-cart-summary-card,
+.s-cart-summary-card--mobile,
+.s-cart-summary-card div,
+.s-cart-summary-card section {
+  background-color: var(--color-background-store, #222222) !important;
+}
+
+.s-cart-summary-card *:not(button):not(.s-button-element):not(.s-button-element *) {
+  color: var(--color-text-store, #e0cfb7) !important;
+}
+
+.s-cart-summary-card button,
+.s-cart-summary-card .s-button-element {
+  background-color: var(--color-primary, #e0cfb7) !important;
+}
