@@ -1,0 +1,32 @@
+#prova-story-tabs,
+#prova-story-tabs .prova-story-tabs__nav,
+#prova-story-tabs .prova-story-panel,
+#prova-story-tabs .article--main {
+  background: transparent !important;
+  color: inherit !important;
+}
+
+#prova-story-tabs .article--main *,
+#prova-story-tabs .prova-story-panel * {
+  color: inherit !important;
+}
+
+#prova-story-tabs .prova-story-tab {
+  background: transparent !important;
+  color: inherit !important;
+  border: 1px solid var(--color-primary, currentColor) !important;
+  opacity: .8;
+}
+
+#prova-story-tabs .prova-story-tab.is-active {
+  background: var(--color-primary) !important;
+  color: var(--color-primary-reverse, #fff) !important;
+  border-color: var(--color-primary) !important;
+  opacity: 1;
+}
+
+#prova-story-tabs .prova-toolbar-btn {
+  background: var(--color-primary) !important;
+  color: var(--color-primary-reverse, #fff) !important;
+  border: none !important;
+}
