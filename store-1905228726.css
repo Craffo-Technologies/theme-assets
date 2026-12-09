@@ -41,9 +41,13 @@ form.form.product-form .bg-white{
 .s-comments-product,.s-button-light-outline{
 		background-color:  #F7F5F2  !important;
 }
+.s-product-card-entry .s-product-card-content .s-product-card-content-main .s-product-card-content-title{
+	display: flex !important;
+	justify-content: center !important;
+}
 
 .s-product-card-entry .s-product-card-content .s-product-card-content-main .s-product-card-content-title {
-    height: 4.9rem !important;
+    height: 3rem !important;
     overflow: hidden !important;
 }
 
