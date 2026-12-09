@@ -30,3 +30,12 @@
   color: var(--color-primary-reverse, #fff) !important;
   border: none !important;
 }
+
+
+.content.content--single-page.w-full{
+	background-color: transparent !important;
+}
+
+.navbar-brand img{
+	filter: unset !important;
+}
