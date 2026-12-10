@@ -60,7 +60,7 @@ justify-content: center !important;
     left: 10px;
     top: 50%;
     transform: translateY(-50%);
-    padding-top: 0.36rem !important;
+    padding-top: 0rem !important;
   }
 #app > div.app-inner.flex.flex-col.min-h-full > div.kayan-header.overflow-hidden.w-full.h-full > div.container{
 	height: 4rem !important;
@@ -113,4 +113,67 @@ color: var(--color-background) !important;
 salla-trust-badges.s-trust-badges-wrapper.hydrated,salla-trust-badges.s-trust-badges-wrapper.hydrated *{
 	display: none !important;
 }
+
+
+@media (max-width: 1023px) {
+  header .flex-1.justify-end > span:has(.sicon-user) {
+    position: absolute !important;
+    top: 29px;      
+    right: 110px;    
+    display: flex !important;
+    align-items: center;
+    z-index: 10;
+  }
+  
+
+  #app > div.app-inner.flex.flex-col.min-h-full > header > div > div > div.flex-1.justify-end.items-center.flex.gap-4 > a{
+    position: relative;
+    left: 20px !important;
+    top: 0px !important;
+  }
+  
+  .s-payments-list {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  justify-content: center;
+  gap: 4px !important;
+}
+.s-payments-list-item {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  max-width: 48px;
+  padding: 3px !important;
+}
+.s-payments-list-item img {
+  width: 100%;
+  height: auto;
+}
+
+}
+
+
+
+ form > section.sticky-product-bar > salla-add-product-button > div > salla-button > button{
+ 	background-color: var(--color-background)!important;
+ }
+ 
+ form > section.sticky-product-bar > salla-add-product-button > div > salla-button > button .s-button-text{
+     color: var(--color-text-theme) !important;
+ }
+ 
+ .s-product-options-grid-mode-span{
+  	background-color: var(--color-background)!important;
+  	border-color: var(--color-text-theme) !important;
+  	 color: var(--color-text-theme) !important;
+ }
+ 
+ .s-product-options-grid-mode input:checked+div{
+ 	background-color: var(--color-text-theme) !important;
+ 	color: var(--color-background)!important;
+ }
+ 
+ .product-index h1#page-main-title ,
+  .product-index #product-filter{
+  	display: none !important;
+  }
 
