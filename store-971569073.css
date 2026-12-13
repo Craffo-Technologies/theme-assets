@@ -1,0 +1,5 @@
+@media only screen and (width >= 1024px) {
+    .rehla-menu .sub-menu li {
+       background-color: var(--header-background-color)!important;
+    }
+}
