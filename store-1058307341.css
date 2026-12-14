@@ -1,0 +1,9 @@
+@media(min-width: 1023px){
+.sand-top-navbar salla-user-menu .s-user-menu-wrapper {
+  position: relative !important;
+}
+
+.sand-top-navbar salla-user-menu .s-user-menu-toggler .s-user-menu-dropdown {
+  left: auto  !important;
+  right: 0 !important;
+}}
