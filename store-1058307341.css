@@ -7,3 +7,24 @@
   left: auto  !important;
   right: 0 !important;
 }}
+
+
+
+@media (min-width: 1024px) {
+  .sand-top-navbar .sand-header-search + div {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+  }
+
+  .sand-top-navbar div:has(> salla-cart-summary) {
+    padding-left: 3.5rem;
+  }
+ .sand-top-navbar salla-wishlist-summary {
+  transform: translate(-6px, 4px);
+}
+}
+
+
