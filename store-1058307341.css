@@ -28,3 +28,41 @@
 }
 
 
+
+
+
+.sand-copyright .navbar-brand {
+  display: inline-block;
+  width: 150px;             
+  height: 60px;             
+  background: url("https://cdn.files.salla.network/other/1044685775/e9bd3f51-b7aa-4751-a72c-d9dc7f219e23-original.png") center / contain no-repeat;
+}
+
+.sand-copyright .navbar-brand img {
+  opacity: 0;                
+  width: 100%;
+  height: 100%;
+  visibility: hidden;
+}
+
+
+.sand-feature .grid > div > .relative.aspect-square {
+  height: 52px !important;
+  width: 52px !important;
+  margin-bottom: 12px !important;
+  flex-shrink: 0;
+}
+
+.sand-feature .grid > div > .relative.aspect-square > img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .sand-feature .grid > div > .relative.aspect-square {
+    height: 56px !important;
+    width: 56px !important;
+  }
+}
