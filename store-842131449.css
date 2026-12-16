@@ -1,0 +1,108 @@
+
+@media(max-width: 768px){
+.taraf-store-footer__inner > .container {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+.taraf-store-footer__inner > .container > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.taraf-store-footer__inner > .container > div:first-child {
+  display: contents;
+}
+.taraf-store-footer__inner > .container > div:first-child > a {
+  order: 1;
+  margin-inline: auto !important;
+  justify-content: center !important;
+}
+.taraf-store-footer__inner > .container > div:first-child > div:not([data-testid]) {
+  order: 2;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.taraf-store-footer__inner > .container > div:last-child {
+  order: 3; 
+}
+.taraf-store-footer__inner [data-testid="store-footer-trust"] {
+  order: 4;
+  width: 100%;
+  justify-content: center;
+}
+.taraf-store-footer__inner > .container > div:nth-child(2) {
+  order: 5;
+}
+
+.taraf-store-footer__inner .footer-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.taraf-store-footer__inner > .container > div:last-child > h3 {
+  display: none;
+}
+
+.taraf-store-footer__inner .footer-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-indent: -9999px;   
+}
+.taraf-store-footer__inner .footer-contact svg {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  text-indent: 0;
+
+}
+
+.taraf-store-footer .taraf-store-footer__inner .footer-contact svg,
+.s-trust-badges-label,
+.s-trust-badges-number{
+	color: var(--color-footer-text) !important;
+}
+
+body > div.app-inner.flex.flex-col.min-h-full.product-card-img--auto > footer > div.store-footer__inner.taraf-store-footer__inner.py-8 > div > div > div:nth-child(2) > salla-social{
+	margin-bottom: unset !important;
+}
+
+
+.taraf-store-footer__inner .s-social-icon {
+  font-size: 28px;          
+}
+.taraf-store-footer__inner .s-social-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.taraf-store-footer__inner .footer-contact {
+  width: 36px;
+  height: 36px;
+}
+.taraf-store-footer__inner .footer-contact svg {
+  width: 28px;
+  height: 28px;
+}
+
+.taraf-store-footer__inner .footer-contact {
+  width: 40px !important;
+  height: 40px !important;
+}
+.taraf-store-footer__inner .footer-contact svg {
+  width: 40px !important;
+  height: 40px !important;
+}}
