@@ -1,0 +1,8 @@
+section.s-block--brand.moving-brands .slide-brand {
+  direction: rtl !important;
+}
+
+section.s-block--brand.moving-brands .slide-brand > ul.slide_brand__content {
+  animation-duration: 180s !important;
+}
+
