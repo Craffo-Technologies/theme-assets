@@ -1,0 +1,15 @@
+.s-product-card-entry .s-product-card-image > a > div.s-product-card-promotion-title {
+  position: absolute !important;
+  inset: 8px 8px auto auto !important;
+  width: fit-content !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: calc(100% - 16px) !important;
+  max-height: none !important;
+  flex: none !important;
+  padding: 4px 10px !important;
+  line-height: 1.4 !important;
+  white-space: normal !important;
+  border-radius: 6px !important;
+}
