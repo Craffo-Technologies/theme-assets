@@ -9,3 +9,8 @@ ul.flex.items-stretch li:nth-child(9) img {
   height: 100% !important ;
   object-fit: contain !important ;
 }
+
+
+li:has(> .lazy[alt="mahally_customer_wallet"]) {
+  display: none !important;
+}
