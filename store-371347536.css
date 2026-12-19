@@ -3,6 +3,24 @@
 store : https://salla.sa/salla-.com-
 */
 
+
+.prestige-card .prestige-product-card-content-icon .s-button-element,
+.prestige-card .prestige-product-card-content-text .s-button-element,
+.product-single .sticky-product-bar__btn .s-add-product-button-main > salla-button > .s-button-element {
+  background-color: var(--background-color-theme) !important;
+  color: var(--main-text-color) !important;
+  border: 1px solid var(--main-text-color) !important;
+  box-shadow: none;
+}
+
+.prestige-card .prestige-product-card-content-icon .s-button-element i,
+.prestige-card .prestige-product-card-content-icon .s-button-element span,
+.prestige-card .prestige-product-card-content-text .s-button-element i,
+.prestige-card .prestige-product-card-content-text .s-button-element span,
+.product-single .sticky-product-bar__btn .s-add-product-button-main > salla-button > .s-button-element span {
+  color: var(--main-text-color) !important;
+}
+
 body .s-comments-product{
     background-color: var(--background-color-theme) !important;
 }
