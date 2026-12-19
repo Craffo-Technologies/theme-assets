@@ -1,17 +1,4 @@
-body.product-single .black-main-content {
-  display: flex;
-  flex-direction: column;
-}
 
-body.product-single .black-main-content > salla-installment {
-  order: 20;
-  margin-top: 20px;
-}
-
-body.product-single .black-main-content > .product__description {
-  order: 21;
-  margin-top: 10px;
-}
 
 form.product-form:has(> section salla-product-size-guide) {
   display: flex;
