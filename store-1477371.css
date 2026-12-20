@@ -1,0 +1,6 @@
+.product-single salla-comments,
+.content.content--single-page salla-comments .s-comments-placeholder
+{
+    display: none !important;
+}
+
