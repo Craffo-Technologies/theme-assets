@@ -141,11 +141,7 @@ border-color:  var(--color-primary)  !important ;
 border: none !important;
 }
 
-.kayan-header  > div > div > div.flex-1 > div.w-24 > a > img{
-display: none !important ;
-width: 4rem !important;
-max-width: 4rem !important;
-}
+
 
 #app > div.app-inner.flex.flex-col.min-h-full > div.custom-bar.w-full.py-5.mb-6.bg-primary.text-white > div > div > salla-social-share > div > slot-fb > salla-button > button{
 background: var(--color-background) !important;
