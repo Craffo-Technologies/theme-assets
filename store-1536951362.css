@@ -1,7 +1,24 @@
 .prova-store-footer .prova-store-footer__inner salla-social .s-social-list .s-social-link a{
-background-color: var(--color-primary) !important;
+background-color: #59606c !important;
+color: #fff !important;
+
 }
 .navbar-brand img
 {
 	filter: unset !important;
+}
+
+.prova-store-footer .prova-store-footer__inner salla-social .s-social-list .s-social-link a svg{
+	opacity: 1!important;
+}
+
+.prova-store-footer .prova-store-footer__inner salla-social .s-social-list .s-social-link a svg
+{
+	height: 15px !important;
+	width: 15px !important;
+}
+.prova-store-footer .prova-store-footer__inner salla-social .s-social-list .s-social-link a
+{
+		height: 30px !important;
+	width: 30px !important;
 }
