@@ -22,3 +22,15 @@ color: #fff !important;
 		height: 30px !important;
 	width: 30px !important;
 }
+@media(min-width: 1024px){
+header.store-header .navbar-brand img{
+	    max-height: 4rem !important;
+    max-width: 250px !important;
+    width: auto;
+}}
+
+.prova-store-footer .navbar-brand img{
+		    max-height: 4rem !important;
+    max-width: 250px !important;
+    width: auto;
+}
