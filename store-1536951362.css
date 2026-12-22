@@ -1,0 +1,7 @@
+.prova-store-footer .prova-store-footer__inner salla-social .s-social-list .s-social-link a{
+background-color: var(--color-primary) !important;
+}
+.navbar-brand img
+{
+	filter: unset !important;
+}
