@@ -1,0 +1,56 @@
+.s-multiple-bundle-product-options-modal-wrapper {
+
+  & salla-slider.s-multiple-bundle-product-options-modal-slider {
+    display: block;
+    width: 120px !important;
+    min-width: 0;
+    margin: 0 auto 12px !important;
+  }
+
+  & .swiper-slide:only-child {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+  & .s-slider-swiper-wrapper { height: auto !important; }
+  & .swiper-slide img {
+    width: 100%;
+    height: auto !important;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+
+  & salla-product-options {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  & .s-product-options-colors-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(75px, 1fr));
+    gap: 10px;
+    min-width: 0;
+    overflow: visible !important;
+  }
+
+  @media (min-width: 640px) {
+    & .s-modal-body {
+      max-width: 640px !important;
+      width: 100%;
+    }
+    & .s-modal-header {
+      display: grid !important;
+      grid-template-columns: 130px minmax(0, 1fr);
+      column-gap: 20px;
+      align-items: start;
+    }
+    & .s-modal-header-inner { grid-column: 1 / -1; }
+
+    & salla-slider.s-multiple-bundle-product-options-modal-slider {
+      grid-column: 1;
+      width: 130px !important;
+      margin: 0 !important;
+    }
+    & salla-product-options { grid-column: 2; }
+  }
+}
