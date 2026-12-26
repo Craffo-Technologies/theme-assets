@@ -51,6 +51,6 @@ overflow: hidden !important;
 }
 
 @media (max-width: 767px) {
-.s-slider-swiper-wrapper:has(img.object-cover) { height: 350px !important; }
+
 .s-slider-swiper-wrapper:has(img.object-cover) img { height: 100% !important; object-position: top; }
 }
