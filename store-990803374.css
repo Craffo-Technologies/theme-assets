@@ -1,5 +1,12 @@
 /* https://siyadvisuals.com/ */
 
+
+.black-store-header .black-top-navbar{
+	background-color: 
+color-mix(in srgb, var(--header-main-color), transparent 40%) !important;
+    color: var(--header-text-color)!important;
+}
+
 footer .s-trust-badges-wrapper {
 display: none !important;	
 }
