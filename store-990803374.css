@@ -1,5 +1,8 @@
 /* https://siyadvisuals.com/ */
 
+.s-trust-badges-label, .s-trust-badges-number{
+	color: var(--color-footer-text) !important;
+}
 
 .black-store-header .black-top-navbar{
 	background-color: 
@@ -7,12 +10,7 @@ color-mix(in srgb, var(--header-main-color), transparent 40%) !important;
     color: var(--header-text-color)!important;
 }
 
-footer .s-trust-badges-wrapper {
-display: none !important;	
-}
-salla-trust-badges.s-trust-badges-wrapper, salla-trust-badges.s-trust-badges-wrapper * {
-display: none !important;
-}
+footer .s-trust-badges-wrapper, footer .s-trust-badges-wrapper * { color: #0A2F2E !important; }
 .black-store-footer .black-store-footer__inner salla-social .s-social-list .s-social-link a:hover {
 background-color: #FFCB3D !important;
 }
