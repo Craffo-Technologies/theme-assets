@@ -1,0 +1,6 @@
+@media (width <= 1023px) {
+    .part-store-header .part-top-navbar>.container>[class~=flex]>.btn--rounded-gray,
+    .part-store-header .btn--rounded-gray{
+    text-overflow: unset !important;
+    max-width: unset !important;
+    }}
