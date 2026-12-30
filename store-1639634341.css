@@ -51,3 +51,7 @@ salla-cart-summary-card,
 .s-cart-summary-card .s-button-element {
   background-color: var(--color-primary, #e0cfb7) !important;
 }
+
+body .s-comments-product{
+	background-color: transparent !important;
+}
