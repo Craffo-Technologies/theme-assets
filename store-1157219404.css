@@ -31,3 +31,62 @@ fill: white !important;
 salla-bought-together * div {
 color: var(--color-add-to-cart-text) !important;
 }
+
+
+
+html:root {
+  --color-card-price: var(--color-text-theme) !important;
+  --color-card-sale-price: var(--color-text-theme) !important;
+  --color-card-disprice: var(--color-text-theme) !important;
+  --color-price-single-product: var(--color-text-theme) !important;
+  --color-price-original-product: var(--color-text-theme) !important;
+  --color-disprice-single-product: var(--color-text-theme) !important;
+  --color-card-add-to-cart-bg: var(--color-primary) !important;
+  --color-card-add-to-cart-text: var(--color-primary-reverse) !important;
+}
+
+.s-product-card-sale-price span,
+.before-price {
+  opacity: .7;
+}
+
+.product-count-down {
+  background-color: var(--color-primary) !important;
+  border-color: var(--color-primary-light) !important;
+  border-radius: 12px;
+  padding: 12px 16px !important;
+}
+.product-count-down > p {
+  color: var(--color-text-theme) !important;
+  margin-bottom: 8px !important;
+}
+.product-count-down salla-count-down * {
+  color: var(--color-text-theme) !important;
+}
+
+.s-bought-together-entry {
+  background-color: var(--color-theme) !important;
+  border: 1px solid var(--color-primary-light) !important;
+}
+.s-bought-together-entry .s-bought-together-title,
+.s-bought-together-entry .s-bought-together-subtitle,
+.s-bought-together-entry .s-bought-together-item-name,
+.s-bought-together-entry .s-bought-together-item-price,
+.s-bought-together-entry .s-bought-together-item-price i {
+  color: var(--color-text-theme) !important;
+}
+.s-bought-together-entry .s-bought-together-item {
+  border-color: var(--color-primary) !important;
+}
+
+
+html:root {
+  --color-cart-hover: #000;
+}
+html body:not(#a):not(#b) .s-product-card-entry salla-add-product-button .s-button-element:hover {
+  background-color: var(--color-cart-hover) !important;
+  border-color: var(--color-cart-hover) !important;
+}
+html body:not(#a):not(#b) .s-product-card-entry salla-add-product-button .s-button-element:hover :is(i, span) {
+  color: var(--color-text-theme) !important;
+}
