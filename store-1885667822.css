@@ -206,4 +206,45 @@ custom-salla-product-card .s-product-card-content, salla-product-card .s-product
 }
 
 
+@media (max-width: 1023px) {
+  .khayal-top-navbar .justify-end > span:has(> .icon-search) {
+    position: absolute;
+    inset-inline-start: 44px;
+    top: 50%;
+    transform: translateY(-50%);
+    line-height: 1;
+    z-index: 5;
+  }
+
+  .khayal-top-navbar .icon-search,
+  .khayal-top-navbar .sicon-menu {
+    display: block;
+    font-size: 20px !important;
+    line-height: 1 !important;
+  }
+
+  .khayal-top-navbar .flex-1.justify-end {
+    gap: 2px;
+  }
+
+  .khayal-top-navbar .user-area salla-cart-summary {
+    margin-inline-start: 2px;
+  }
+
+  html body .store-header .khayal-top-navbar i.header-btn__icon.header-btn__icon.header-btn__icon {
+    font-size: 20px !important;
+    width: 34px !important;
+    height: 34px !important;
+  }
+
+  html body .store-header .khayal-top-navbar .s-cart-summary-count.s-cart-summary-count {
+    width: 16px !important;
+    height: 16px !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    font-size: 10px !important;
+    line-height: 16px !important;
+  }
+}
+
 
